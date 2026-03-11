@@ -1,0 +1,30 @@
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled executables and libraries
+*.exe
+*.out
+*.app
+*.so
+*.dylib
+*.dll
+
+# Visual Studio / IDE specific files
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Debug and temporary files
+*.pdb
+*.idb
+*.ilk
+*.log
