@@ -17,7 +17,7 @@
 
 ## 🚀 How to Run
 1. Clone the repository:
-   git clone https://github.com/YourUsername/Royal-Guardian.git
+   git clone https://github.com/Hashir-Rehman24/Royal-Guardian.git
 2. Navigate to the project directory.
 3. Compile the `Royal_Guardian.cpp` file using a standard C++ compiler (like MinGW for Windows):
    g++ Royal_Guardian.cpp -o RoyalGuardian.exe
